@@ -1,0 +1,53 @@
+{
+    "name": "smmahfujurrahman/localization",
+    "description": "A Laravel package providing Artisan commands to extract, auto-translate, wrap, and sort Blade translation strings with Google Translate support.",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "localization",
+        "translation",
+        "blade",
+        "i18n",
+        "google-translate",
+        "auto-translate",
+        "extract"
+    ],
+    "homepage": "https://github.com/MahfujuRahman/localization",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "SM Mahfujur Rahman",
+            "email": "mahfujur.dev@gmail.com",
+            "homepage": "https://github.com/MahfujuRahman",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/MahfujuRahman/localization/issues",
+        "source": "https://github.com/MahfujuRahman/localization"
+    },
+    "require": {
+        "php": "^8.1|^8.2|^8.3|^8.4",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/console": "^10.0|^11.0|^12.0|^13.0",
+        "stichoza/google-translate-php": "^5.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SMMahfujurRahman\\Localization\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SMMahfujurRahman\\Localization\\LocalizationServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
